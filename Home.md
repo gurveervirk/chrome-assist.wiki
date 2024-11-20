@@ -19,10 +19,10 @@ Our goal is to deliver a seamless, user-friendly experience with on-device proce
 
 ## 📖 What You'll Find in This Wiki  
 
-1. [**Setup**](./setup.md):  
+1. [**Setup**](./Setup):  
    Step-by-step instructions to download, install, and configure Chrome-Assist.  
 
-2. [**Functionalities**](./functionalities.md):  
+2. [**Functionalities**](./Functionalities):  
    A detailed breakdown of each feature, including tips for optimal use.  
 
 ---
