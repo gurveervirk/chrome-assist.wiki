@@ -60,4 +60,4 @@ Alternatively, you can build the extension manually:
 
 ---
 
-You're all set! Head over to the **[Functionalities](./functionalities.md)** page to learn how to use Chrome-Assist's powerful features. 🎉  
+You're all set! Head over to the **[Functionalities](../Functionalities)** page to learn how to use Chrome-Assist's powerful features. 🎉  
