@@ -10,7 +10,7 @@ Welcome to the **Functionalities Guide** for Chrome-Assist! Explore the powerful
 Generate summaries of selected text in various formats, such as:  
 - **“tl;dr”**  
 - **Key Points**  
-- etc
+- etc.
 
 ### How to Use:  
 1. Select / Highlight text on a webpage.  
@@ -97,6 +97,22 @@ Organize and process bookmarks by storing:
 
 ---
 
+## 🔍 **Hybrid Search over Outputs and Bookmark Summaries**  
+
+### What It Does:  
+Provides a **Hybrid Search** over the **Outputs** and **Bookmark Summaries**.  
+- **Full Text Search**: Automatically performs a search across all outputs and bookmarked summaries.  
+- **Semantic Search**: Click the search button in the search box to perform a semantic search for more contextually relevant results.
+
+### How to Use:  
+1. Navigate to the **Outputs** or **Bookmarks** tab in the side panel.  
+2. Click the **Search Icon** to open the search box.  
+3. Start typing to automatically perform a **Full Text Search**.  
+4. To perform a **Semantic Search**, click the **Search Button** in the search box.  
+5. View the results underneath in box in the same tab. 
+
+---
+
 ## ⚙️ **Customizable Settings**  
 
 ### What You Can Configure:  
@@ -106,13 +122,14 @@ Organize and process bookmarks by storing:
 1. Open the **settings tab** in the side panel.  
 2. Adjust the preferences to suit your needs.  
 > Note: Make sure you don't leave the context setting for Write and Rewrite empty, for now.
+
 ---
 
 ## 💡 Tips for Best Results  
 
 - **Highlight Specific Text**: Use selection-based features for better results.  
 - **Experiment with Prompts**: For rewriting and composing, try different prompts to see varied outputs.  
-- **Use Shortcuts**: Save time by using keyboard shortcuts! (But, make sure you open the side panel first, for now 😊)
+- **Use Shortcuts**: Save time by using keyboard shortcuts! (But, make sure you open the side panel first, for now 😊)  
 > Note: When using the shortcuts, if nothing is selected, the app summarizes the entire page.
 
-For setup details, return to the [Setup Guide](./setup.md). Enjoy exploring Chrome-Assist! 🚀  
+For setup details, return to the [Setup Guide](../Setup). Enjoy exploring Chrome-Assist! 🚀  
