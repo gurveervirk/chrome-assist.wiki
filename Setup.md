@@ -20,7 +20,7 @@ Welcome to the **Setup Guide** for **Chrome-Assist**! Follow these simple steps 
    3. Click **Load unpacked** and select the folder containing the extracted files.  
 
 4. 🛡️ **Grant Permissions**:  
-   Ensure you grant permissions for **storage**, **scripting**, and **active tabs** to allow Chrome-Assist to function properly.
+   Ensure you grant permissions for **storage**, **scripting**, and **active tabs** to allow Chrome-Assist to function properly. You should also grant permission for **Voice** in site settings in this Chrome Extension settings to use the *Voice Input* functionality in the home page.
 
 ---
 
@@ -46,7 +46,7 @@ Alternatively, you can build the extension manually:
    ```  
 
 4. **Load the Build Folder**:  
-   Follow the steps under "Load the Extension in Chrome" above, using the `build` folder.  
+   Follow the steps under "Load the Extension in Chrome" above, using the `build` folder.
 
 ---
 
